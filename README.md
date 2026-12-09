@@ -16,3 +16,21 @@ tp-integrador-git-quiroga-claudio/
     ├── 02-seguridad.md
     └── 03-circuitos.md
 ```
+
+## Comandos principales utilizados
+| Comando | Para qué sirve |
+|---|---|
+| `git init` | Inicia un repositorio local |
+| `git status` | Muestra el estado de los archivos |
+| `git add` | Pasa cambios al área de preparación |
+| `git commit -m` | Registra los cambios con un mensaje |
+| `git log --oneline` | Muestra el historial resumido |
+| `git reset` | Saca un archivo del área de preparación |
+| `git switch -c` | Crea una rama y se cambia a ella |
+| `git merge` | Integra una rama en la actual |
+| `git push` | Envía los commits a GitHub |
+| `git pull` | Trae los cambios desde GitHub |
+| `git clone` | Copia un repositorio remoto |
+
+## Autor
+Claudio Quiroga — Curso "Introducción a Git y GitHub para la Gestión de Proyectos Digitales", Nodo Tecnológico Catamarca Capital.
