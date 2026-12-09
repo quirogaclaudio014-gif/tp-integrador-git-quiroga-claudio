@@ -6,7 +6,10 @@
 - Fecha de entrega: (completar)
 
 ## Enlace al repositorio
-(completar)
+https://github.com/quirogaclaudio014-gif/tp-integrador-git-quiroga-claudio
+
+## Enlace al issue
+https://github.com/quirogaclaudio014-gif/tp-integrador-git-quiroga-claudio/issues/1
 
 ## Enlace al pull request
 (completar)
