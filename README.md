@@ -14,7 +14,8 @@ tp-integrador-git-quiroga-claudio/
 └── docs/
     ├── 01-herramientas.md
     ├── 02-seguridad.md
-    └── 03-circuitos.md
+    ├── 03-circuitos.md
+    └── 04-glosario.md
 ```
 
 ## Comandos principales utilizados
